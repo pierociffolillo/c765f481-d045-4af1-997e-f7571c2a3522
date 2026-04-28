@@ -1,0 +1,25 @@
+{
+  "name": "skill-registry",
+  "version": "1.0.0",
+  "description": "A local skill manager compatible with OpenAI Codex folder-based skills",
+  "main": "dist/index.js",
+  "bin": {
+    "skills": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli/index.ts",
+    "start": "node dist/cli/index.js"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "gray-matter": "^4.0.3",
+    "chalk": "^4.1.2",
+    "glob": "^10.3.10"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2"
+  }
+}
